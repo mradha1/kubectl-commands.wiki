@@ -7,7 +7,7 @@ b) kubectl get pods <podname> -o yaml <br>
 
 How do i view the logs of the pod ? <br>
 
-a) kubectl logs pod_name> <br>
+a) kubectl logs pod_name <br>
 
 ***
 
