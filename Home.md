@@ -4,6 +4,9 @@ b) kubectl get pods <br>
 b) kubectl get pods <podname> -o yaml <br>
 
 How do i view the logs of the pod ? <br>
-kubectl logs <podname>
+kubectl logs <podname> <br>
+
+if you have multiple contianers running inside a pod ,then 
+kubectl logs <podname> -c <containername>
 
 
